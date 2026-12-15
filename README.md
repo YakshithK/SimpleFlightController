@@ -56,7 +56,7 @@ The CubeMX firmware skeleton is checked in with a first bench bring-up attempt: 
 
 ## AI Disclosure
 
-AI tools were used during this project to help review the schematic and datasheet values, debug KiCad DRC issues, fix the 3D model/STEP export, prepare the BOM and README, and assist with firmware bring-up code. The board layout, footprint library, and final design choices were checked by hand.
+AI tools were used during this project to help review the schematic and datasheet values, debug KiCad DRC issues, fix the 3D model/STEP export.
 
 ## Repo Index
 
