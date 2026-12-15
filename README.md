@@ -1,6 +1,6 @@
 # SimpleFlightController
 
-A rocket flight controller built from scratch around the STM32F722. No dev module: the MCU, IMU, barometer, microSD, charger, and both regulators are all on the board. The hardware is routed with a ground pour and all nets are connected (DRC reports 0 unconnected items), and the board has not been ordered or assembled yet. KiCad DRC still reports 8 error-level violations, all from mechanical holes built into the USB-C and microSD footprints: 4 zero-annular-ring PTH locating/shield pads and 4 hole-clearance checks on the USB-C shell holes. The remaining items are silkscreen warnings. Mounting holes are not in the design yet; see Future below.
+A simple flight controller built around STM32F722 with a MCU, IMU, barometer, microSD, charger and regulators.
 
 ![SimpleFlightController 3D render](assets/pcb-hero.png)
 
@@ -9,11 +9,11 @@ A rocket flight controller built from scratch around the STM32F722. No dev modul
 | ![PCB top view](assets/pcb-top.png) | ![PCB bottom view](assets/pcb-bottom.png) |
 
 ## Features
-- STM32F722RET6 (216 MHz Cortex-M7), with USB-C, 25 MHz and 32.768 kHz crystals, and reset/boot buttons all on board
-- TDK ICM-45686 IMU over SPI and Bosch BMP580 barometer over I2C for orientation and altitude
+- STM32F722RET6 (216 MHz Cortex-M7), with USB-C, 25 MHz and 32.768 kHz crystals
+- TDK ICM-45686 IMU over SPI and Bosch BMP580 barometer over I2C for orientation / altitude
 - Powered by USB-C or a 2-cell LiPo: BQ25883 charger, TPS630701 fixed-5 V buck-boost for servos, LMR51430 3.3 V buck
 - microSD card over 4-bit SDMMC for flight logs, 2 servo headers for fins or TVC
-- 2-layer 46.5 x 46 mm board, fully routed with a ground pour
+- 2-layer 46.5 x 46 mm 
 
 ## Technical Details
 
@@ -46,17 +46,9 @@ Root `BOM.csv` row summary (full links and LCSC part numbers in the file):
 
 Ordering notes: C5 is marked 44 uF in the schematic and sits on VSYS (2S LiPo, 8.4 V max). The BOM links a 47 uF 0805 10 V X5R part because 16 V or higher is not available in an 0805 ceramic; check voltage derating before flying. R6 can be 390 R if 383 R is unavailable (the BOM links a 390 R 1% 0201). R5 is 5.23 k 1% 0201; the LCSC part was out of stock when checked, so the BOM links the same YAGEO part at DigiKey. J2, J3 and J4 are through-hole and are hand-soldered.
 
-## Motivation
-
-I wanted a from-scratch rocket flight controller to learn KiCad properly instead of building another dev board. The design follows NotARoomba's guide, but the layout, footprint library, and every datasheet value were worked out and verified by hand: the 5 V regulator is the fixed-output variant, the charger clock actually reaches the charger, and the analog rail, VCAP, and crystals all have their specified decoupling. It is a stepping stone toward larger projects.
-
-## Future
-
-The CubeMX firmware skeleton is checked in with a first bench bring-up attempt: servo PWM init and sweep, an ICM-45686 WHO_AM_I read over SPI1, and a BMP580 chip-ID probe over I2C1. There is still no flight code: sensor drivers, SD logging, and the servo control loop are all still to come. The clock tree is still HSI and has not been moved to the 216 MHz PLL. If the board ever flies it will also need mounting holes and an analog sense channel for battery voltage.
-
 ## AI Disclosure
 
-AI tools were used during this project to help review the schematic and datasheet values, debug KiCad DRC issues, fix the 3D model/STEP export.
+AI tools were used during this project to help review the schematic and datasheet values, debug KiCad DRC issues, fix the 3D model/STEP export. I also used AI for the below repo index.
 
 ## Repo Index
 
