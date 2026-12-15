@@ -88,8 +88,10 @@ AI tools were used during this project to help review the schematic and datashee
 | --- | --- |
 | [`production/SimpleFlightController-gerbers.zip`](production/SimpleFlightController-gerbers.zip) | Zipped Gerbers + drill, ready to upload to the fab |
 | [`production/gerbers/`](production/gerbers/) | Gerber plot, drill, and pick-and-place files |
-| [`production/bom.csv`](production/bom.csv) | Bill of materials for the assembler |
-| [`production/positions.csv`](production/positions.csv) | Component positions for the assembler |
+| [`production/jlc_bom.csv`](production/jlc_bom.csv) | JLCPCB SMT BOM (SMD parts only, LCSC part numbers; excludes hand-soldered J2, J3, J4) |
+| [`production/jlc_cpl.csv`](production/jlc_cpl.csv) | JLCPCB pick-and-place file generated from the current PCB (SMD parts only) |
+| [`production/bom.csv`](production/bom.csv) | KiCad bill of materials for all parts |
+| [`production/positions.csv`](production/positions.csv) | Full component position export for all parts |
 
 ### Hardware: Visual References
 
