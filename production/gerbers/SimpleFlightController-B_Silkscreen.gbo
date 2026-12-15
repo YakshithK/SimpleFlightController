@@ -1,46 +1,20 @@
-G04 #@! TF.GenerationSoftware,KiCad,Pcbnew,10.0.6*
-G04 #@! TF.CreationDate,2026-10-21T20:42:06-04:00*
-G04 #@! TF.ProjectId,SimpleFlightController,53696d70-6c65-4466-9c69-676874436f6e,rev?*
-G04 #@! TF.SameCoordinates,Original*
-G04 #@! TF.FileFunction,Legend,Bot*
-G04 #@! TF.FilePolarity,Positive*
+%TF.GenerationSoftware,KiCad,Pcbnew,10.0.6*%
+%TF.CreationDate,2026-12-15T17:08:48-05:00*%
+%TF.ProjectId,SimpleFlightController,53696d70-6c65-4466-9c69-676874436f6e,rev?*%
+%TF.SameCoordinates,Original*%
+%TF.FileFunction,Legend,Bot*%
+%TF.FilePolarity,Positive*%
 %FSLAX46Y46*%
 G04 Gerber Fmt 4.6, Leading zero omitted, Abs format (unit mm)*
-G04 Created by KiCad (PCBNEW 10.0.6) date 2026-10-21 20:42:06*
+G04 Created by KiCad (PCBNEW 10.0.6) date 2026-12-15 17:08:48*
 %MOMM*%
 %LPD*%
 G01*
 G04 APERTURE LIST*
-G04 Aperture macros list*
-%AMRoundRect*
-0 Rectangle with rounded corners*
-0 $1 Rounding radius*
-0 $2 $3 $4 $5 $6 $7 $8 $9 X,Y pos of 4 corners*
-0 Add a 4 corners polygon primitive as box body*
-4,1,4,$2,$3,$4,$5,$6,$7,$8,$9,$2,$3,0*
-0 Add four circle primitives for the rounded corners*
-1,1,$1+$1,$2,$3*
-1,1,$1+$1,$4,$5*
-1,1,$1+$1,$6,$7*
-1,1,$1+$1,$8,$9*
-0 Add four rect primitives between the rounded corners*
-20,1,$1+$1,$2,$3,$4,$5,0*
-20,1,$1+$1,$4,$5,$6,$7,0*
-20,1,$1+$1,$6,$7,$8,$9,0*
-20,1,$1+$1,$8,$9,$2,$3,0*%
-G04 Aperture macros list end*
 %ADD10C,0.000000*%
-%ADD11RoundRect,0.250000X0.750000X-0.750000X0.750000X0.750000X-0.750000X0.750000X-0.750000X-0.750000X0*%
-%ADD12C,2.000000*%
-%ADD13C,1.000000*%
-%ADD14R,1.700000X1.700000*%
-%ADD15C,1.700000*%
-%ADD16C,0.700000*%
-%ADD17O,1.100000X1.900000*%
-%ADD18O,1.200000X1.600000*%
 G04 APERTURE END LIST*
 D10*
-G04 #@! TO.C,G\u002A\u002A\u002A*
+%TO.C,G\u002A\u002A\u002A*%
 G36*
 X43976950Y-56500532D02*
 G01*
@@ -2392,45 +2366,5 @@ X32020035Y-42607092D01*
 X32020035Y-42692645D01*
 X32020035Y-42843528D01*
 G37*
-G04 #@! TD*
-%LPC*%
-D11*
-G04 #@! TO.C,J2*
-X60000000Y-58500000D03*
-D12*
-X60000000Y-55960000D03*
-G04 #@! TD*
-D13*
-G04 #@! TO.C,U4*
-X50500000Y-31000000D03*
-X42500000Y-31000000D03*
-G04 #@! TD*
-D14*
-G04 #@! TO.C,J3*
-X61548468Y-29327838D03*
-D15*
-X59008468Y-29327838D03*
-X56468468Y-29327838D03*
-G04 #@! TD*
-D14*
-G04 #@! TO.C,J4*
-X61580000Y-33000000D03*
-D15*
-X59040000Y-33000000D03*
-X56500000Y-33000000D03*
-G04 #@! TD*
-D16*
-G04 #@! TO.C,USB1*
-X26610000Y-67617500D03*
-X32390000Y-67617500D03*
-D17*
-X25180000Y-67087500D03*
-D18*
-X25180000Y-71297500D03*
-D17*
-X33820000Y-67087500D03*
-D18*
-X33820000Y-71297500D03*
-G04 #@! TD*
-%LPD*%
+%TD*%
 M02*
