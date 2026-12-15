@@ -806,7 +806,7 @@
 			(uuid "fa5b6ca7-304a-4e81-9104-0fe6f29811d1")
 		)
 		(embedded_fonts no)
-		(model "lib/lcsc/easyeda2kicad.3dshapes/IND-SMD_L3.0-W3.0-H1.5.wrl"
+		(model "lib/lcsc/easyeda2kicad.3dshapes/IND-SMD_L3.0-W3.0-H1.5.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -1343,7 +1343,7 @@
 			(uuid "2c83aa90-90c4-4be9-9400-aa9a800ea583")
 		)
 		(embedded_fonts no)
-		(model "lib/lcsc/easyeda2kicad.3dshapes/IND-SMD_L4.0-W4.0-A.wrl"
+		(model "lib/lcsc/easyeda2kicad.3dshapes/IND-SMD_L4.0-W4.0-A.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -2401,7 +2401,7 @@
 			(uuid "befafa8b-7416-4c8e-9259-3ada31024021")
 		)
 		(embedded_fonts no)
-		(model "lib/lcsc/easyeda2kicad.3dshapes/VQFN-HR-15_L3.0-W2.5-H0.9-P0.50-BL_TPS63070RNMR.wrl"
+		(model "lib/lcsc/easyeda2kicad.3dshapes/VQFN-HR-15_L3.0-W2.5-H0.9-P0.50-BL_TPS63070RNMR.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -2926,7 +2926,7 @@
 			(uuid "680fd837-7a0b-45a8-bd1a-636132ea2978")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/TerminalBlock.3dshapes/TerminalBlock_Xinya_XY308-2.54-2P_1x02_P2.54mm_Horizontal.step"
+		(model "${KICAD10_3DMODEL_DIR}/TerminalBlock_Phoenix.3dshapes/TerminalBlock_Phoenix_MPT-0,5-2-2.54_1x02_P2.54mm_Horizontal.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -3992,7 +3992,7 @@
 			(uuid "4a7d7742-495d-4c23-90ee-c112016c6dd4")
 		)
 		(embedded_fonts no)
-		(model "lib/lcsc/easyeda2kicad.3dshapes/L0603_L1.6-W0.8-H0.5_BEAD.wrl"
+		(model "lib/lcsc/easyeda2kicad.3dshapes/L0603_L1.6-W0.8-H0.5_BEAD.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -4813,7 +4813,7 @@
 			(uuid "41907055-95e6-45c4-af16-202befa486bf")
 		)
 		(embedded_fonts no)
-		(model "lib/lcsc/easyeda2kicad.3dshapes/LGA-10_L2.0-W2.0-P0.50-TL_BMP580.wrl"
+		(model "lib/lcsc/easyeda2kicad.3dshapes/LGA-10_L2.0-W2.0-P0.50-TL_BMP580.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -5690,7 +5690,7 @@
 			(uuid "ae30a01a-3ef0-4ffe-812b-cf52e28ebdc6")
 		)
 		(embedded_fonts no)
-		(model "lib/lcsc/easyeda2kicad.3dshapes/LGA-14_L2.5-W3.0-H0.9-P0.50.wrl"
+		(model "lib/lcsc/easyeda2kicad.3dshapes/LGA-14_L2.5-W3.0-H0.9-P0.50.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -7084,7 +7084,7 @@
 			(uuid "414f06e9-5a7e-4c22-9b0c-60a41c4d1958")
 		)
 		(embedded_fonts no)
-		(model "lib/lcsc/easyeda2kicad.3dshapes/SW-SMD_L3.9-W2.9-H2.0-LS4.8.wrl"
+		(model "lib/lcsc/easyeda2kicad.3dshapes/SW-SMD_L3.9-W2.9-H2.0-LS4.8.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -7906,6 +7906,17 @@
 			(uuid "c3f18850-2245-42be-94a4-cc2a2d2885b1")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Connector_Card.3dshapes/microSD_HC_Hirose_DM3AT-SF-PEJM5.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Resistor_SMD:R_0201_0603Metric"
 		(layer "F.Cu")
@@ -8799,7 +8810,7 @@
 			(uuid "68b8b181-d017-496f-9ebd-225566175e3a")
 		)
 		(embedded_fonts no)
-		(model "lib/lcsc/easyeda2kicad.3dshapes/CRYSTAL-SMD_4P-L3.2-W2.5-BL.wrl"
+		(model "lib/lcsc/easyeda2kicad.3dshapes/CRYSTAL-SMD_4P-L3.2-W2.5-BL.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -9402,7 +9413,7 @@
 			(uuid "c6052013-546b-4a01-a4eb-56e41d229d92")
 		)
 		(embedded_fonts no)
-		(model "lib/lcsc/easyeda2kicad.3dshapes/L2520.wrl"
+		(model "lib/lcsc/easyeda2kicad.3dshapes/L2520.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -12788,7 +12799,7 @@
 			(uuid "5cdcbf79-1222-43bd-904c-f2a24d3d7d8b")
 		)
 		(embedded_fonts no)
-		(model "lib/lcsc/easyeda2kicad.3dshapes/LQFP-64_L10.0-W10.0-H1.4-LS12.0-P0.50.wrl"
+		(model "lib/lcsc/easyeda2kicad.3dshapes/LQFP-64_L10.0-W10.0-H1.4-LS12.0-P0.50.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -13680,7 +13691,7 @@
 			(uuid "e7188f5d-13b7-46a9-b4db-787f7a2b463d")
 		)
 		(embedded_fonts no)
-		(model "lib/lcsc/easyeda2kicad.3dshapes/SOT-23-6_L2.9-W1.6-H1.5-LS2.8-P0.95.wrl"
+		(model "lib/lcsc/easyeda2kicad.3dshapes/SOT-23-6_L2.9-W1.6-H1.5-LS2.8-P0.95.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -14044,7 +14055,7 @@
 			(uuid "1f8739dd-2f37-4d77-aabd-2431cb029922")
 		)
 		(embedded_fonts no)
-		(model "lib/lcsc/easyeda2kicad.3dshapes/FC-135R_L3.2-W1.5.wrl"
+		(model "lib/lcsc/easyeda2kicad.3dshapes/FC-135R_L3.2-W1.5.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -14623,7 +14634,7 @@
 			(uuid "0dd66bc5-c526-4b65-89e5-6cc3b0294575")
 		)
 		(embedded_fonts no)
-		(model "lib/lcsc/easyeda2kicad.3dshapes/SW-SMD_L3.9-W2.9-H2.0-LS4.8.wrl"
+		(model "lib/lcsc/easyeda2kicad.3dshapes/SW-SMD_L3.9-W2.9-H2.0-LS4.8.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -15300,7 +15311,7 @@
 			(uuid "a6585101-4a89-43b4-94c0-4f09c5b7b1ce")
 		)
 		(embedded_fonts no)
-		(model "lib/lcsc/easyeda2kicad.3dshapes/USB-C-SMD_TYPE-C-6PIN-2MD-073.wrl"
+		(model "lib/lcsc/easyeda2kicad.3dshapes/USB-C-SMD_TYPE-C-6PIN-2MD-073.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -16131,7 +16142,7 @@
 			(uuid "ba7d3cd3-340e-4cfb-b57e-7054e6ba4cb8")
 		)
 		(embedded_fonts no)
-		(model "lib/lcsc/easyeda2kicad.3dshapes/VFQFPN-24_L4.0-W4.0-H0.9-P0.50.wrl"
+		(model "lib/lcsc/easyeda2kicad.3dshapes/VFQFPN-24_L4.0-W4.0-H0.9-P0.50.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -20028,6 +20039,14 @@
 		(uuid "0955f8d6-9000-49eb-b444-70709f9ae97c")
 	)
 	(segment
+		(start 29.82 29.5)
+		(end 31.52 29.5)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "RESET")
+		(uuid "7ea2956e-8afc-4232-8af9-d52af6db0c3a")
+	)
+	(segment
 		(start 33.363603 46)
 		(end 32.5 45.136397)
 		(width 0.2)
@@ -23872,12 +23891,11 @@
 				(xy 27.994747 31.1305) (xy 27.994748 31.1305) (xy 28.053231 31.118867) (xy 28.119552 31.074552)
 				(xy 28.163867 31.008231) (xy 28.1755 30.949748) (xy 28.1755 29.8995) (xy 28.194407 29.841309) (xy 28.243907 29.805345)
 				(xy 28.2745 29.8005) (xy 29.514443 29.8005) (xy 29.56807 29.817924) (xy 29.568468 29.817236) (xy 29.571706 29.819105)
-				(xy 29.572634 29.819407) (xy 29.574014 29.820438) (xy 29.582669 29.825435) (xy 29.665413 29.873207)
+				(xy 29.572634 29.819407) (xy 29.574014 29.820438) (xy 29.574087 29.82048) (xy 29.665413 29.873207)
 				(xy 29.767273 29.9005) (xy 29.767275 29.9005) (xy 29.872725 29.9005) (xy 29.872727 29.9005) (xy 29.974587 29.873207)
-				(xy 30.065913 29.82048) (xy 30.14048 29.745913) (xy 30.193207 29.654587) (xy 30.2205 29.552727)
-				(xy 30.2205 29.447273) (xy 30.193207 29.345413) (xy 30.161272 29.2901) (xy 31.0395 29.2901) (xy 31.0395 29.709896)
-				(xy 31.039501 29.709907) (xy 31.046027 29.759486) (xy 31.046027 29.759488) (xy 31.096774 29.868313)
-				(xy 31.096775 29.868314) (xy 31.096776 29.868316) (xy 31.181684 29.953224) (xy 31.290513 30.003972)
+				(xy 30.065913 29.82048) (xy 30.065912 29.82048) (xy 30.071532 29.817236) (xy 30.072256 29.81849)
+				(xy 30.122968 29.800534) (xy 30.125557 29.8005) (xy 31.002083 29.8005) (xy 31.060274 29.819407)
+				(xy 31.091806 29.857659) (xy 31.096776 29.868316) (xy 31.181684 29.953224) (xy 31.290513 30.003972)
 				(xy 31.340099 30.0105) (xy 31.6999 30.010499) (xy 31.72591 30.007075) (xy 31.78607 30.018226) (xy 31.824042 30.05483)
 				(xy 31.830278 30.065374) (xy 31.944625 30.179721) (xy 32.083802 30.26203) (xy 32.229999 30.304504)
 				(xy 32.23 30.304504) (xy 32.23 29.750001) (xy 32.73 29.750001) (xy 32.73 30.304504) (xy 32.876197 30.26203)
@@ -23908,16 +23926,17 @@
 				(xy 32.23 28.695494) (xy 32.083805 28.737968) (xy 32.083801 28.737969) (xy 31.944624 28.820279)
 				(xy 31.944622 28.82028) (xy 31.830283 28.934618) (xy 31.824042 28.945171) (xy 31.778143 28.985631)
 				(xy 31.725909 28.992924) (xy 31.699901 28.9895) (xy 31.340104 28.9895) (xy 31.340092 28.989501)
-				(xy 31.290513 28.996027) (xy 31.290511 28.996027) (xy 31.181686 29.046774) (xy 31.096774 29.131686)
-				(xy 31.046029 29.24051) (xy 31.046028 29.240511) (xy 31.0395 29.2901) (xy 30.161272 29.2901) (xy 30.14048 29.254087)
-				(xy 30.065913 29.17952) (xy 29.988533 29.134845) (xy 29.974589 29.126794) (xy 29.974588 29.126793)
-				(xy 29.974587 29.126793) (xy 29.872727 29.0995) (xy 29.767273 29.0995) (xy 29.665413 29.126793)
-				(xy 29.665412 29.126793) (xy 29.66541 29.126794) (xy 29.665409 29.126794) (xy 29.568468 29.182764)
-				(xy 29.567743 29.181509) (xy 29.517032 29.199466) (xy 29.514443 29.1995) (xy 28.2745 29.1995) (xy 28.216309 29.180593)
-				(xy 28.180345 29.131093) (xy 28.1755 29.1005) (xy 28.1755 29.050253) (xy 28.175498 29.050241) (xy 28.169765 29.021419)
-				(xy 28.163867 28.991769) (xy 28.119552 28.925448) (xy 28.117026 28.92376) (xy 28.053233 28.881134)
-				(xy 28.053231 28.881133) (xy 28.053228 28.881132) (xy 28.053227 28.881132) (xy 27.994758 28.869501)
-				(xy 27.994748 28.8695) (xy 26.725252 28.8695) (xy 26.725251 28.8695) (xy 26.725241 28.869501) (xy 26.666772 28.881132)
+				(xy 31.290513 28.996027) (xy 31.290511 28.996027) (xy 31.181686 29.046774) (xy 31.096776 29.131684)
+				(xy 31.091808 29.142339) (xy 31.050079 29.187087) (xy 31.002083 29.1995) (xy 30.125557 29.1995)
+				(xy 30.071929 29.182075) (xy 30.071532 29.182764) (xy 30.068293 29.180894) (xy 30.067366 29.180593)
+				(xy 30.065985 29.179561) (xy 29.974589 29.126794) (xy 29.974588 29.126793) (xy 29.974587 29.126793)
+				(xy 29.872727 29.0995) (xy 29.767273 29.0995) (xy 29.665413 29.126793) (xy 29.665412 29.126793)
+				(xy 29.66541 29.126794) (xy 29.665409 29.126794) (xy 29.568468 29.182764) (xy 29.567743 29.181509)
+				(xy 29.517032 29.199466) (xy 29.514443 29.1995) (xy 28.2745 29.1995) (xy 28.216309 29.180593) (xy 28.180345 29.131093)
+				(xy 28.1755 29.1005) (xy 28.1755 29.050253) (xy 28.175498 29.050241) (xy 28.169765 29.021419) (xy 28.163867 28.991769)
+				(xy 28.119552 28.925448) (xy 28.117026 28.92376) (xy 28.053233 28.881134) (xy 28.053231 28.881133)
+				(xy 28.053228 28.881132) (xy 28.053227 28.881132) (xy 27.994758 28.869501) (xy 27.994748 28.8695)
+				(xy 26.725252 28.8695) (xy 26.725251 28.8695) (xy 26.725241 28.869501) (xy 26.666772 28.881132)
 				(xy 26.666766 28.881134) (xy 26.600451 28.925445) (xy 26.600445 28.925451) (xy 26.556134 28.991766)
 				(xy 26.556132 28.991772) (xy 26.544501 29.050241) (xy 26.5445 29.050253) (xy 24.115 29.050253) (xy 24.115 29.022175)
 				(xy 24.108598 28.962629) (xy 24.108596 28.962618) (xy 24.058353 28.827911) (xy 24.058352 28.827909)

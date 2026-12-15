@@ -1,3 +1,2 @@
-software/Drivers/**
-software/EWARM/**
-software/Core/**
+﻿firmware/Drivers/**
+.history/
