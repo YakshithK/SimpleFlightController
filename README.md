@@ -27,7 +27,7 @@ Power comes from USB-C (5 V VBUS) or a 2-cell LiPo on the screw terminal. A BQ25
 
 ## Bill of Materials
 
-The build-cost BOM is [`BOM.csv`](BOM.csv). The KiCad/assembler BOM is [`production/bom.csv`](production/bom.csv). Every part row in root `BOM.csv` has a product-page link. Components are included in the single JLCPCB fabrication + assembly line, so the delivered total is the quoted order cost and not the sum of the individual part rows. Passive LCSC links are matched parts with the same value and package; confirm stock before ordering.
+The build-cost BOM is [`BOM.csv`](BOM.csv). The KiCad/assembler BOM is [`production/bom.csv`](production/bom.csv); the JLCPCB SMT BOM and placement files are [`production/jlc_bom.csv`](production/jlc_bom.csv) and [`production/jlc_cpl.csv`](production/jlc_cpl.csv). Every part row in root `BOM.csv` has a product-page link. Components are included in the single JLCPCB fabrication + assembly line, so the delivered total is the quoted order cost and not the sum of the individual part rows. All passive parts are 0402 or 0805 with LCSC part numbers; confirm stock before ordering.
 
 Root `BOM.csv` row summary (full links and LCSC part numbers in the file):
 
@@ -42,13 +42,13 @@ Root `BOM.csv` row summary (full links and LCSC part numbers in the file):
 | 7 | USB1 | 1 | USB-C 16-pin | 5 V in, USB FS data, CC 5.1 k pull-downs |
 | 8 | U4 | 1 | microSD socket | 4-bit SDMMC plus card detect |
 | 9 | X1, X2 | 2 | 25 MHz / 32.768 kHz crystals | C0G load caps to match each crystal's CL |
-| 10 | assorted | 63 | 0201 resistors, 0402/0805 MLCCs | Ceramic decoupling and dividers throughout |
+| 10 | assorted | 63 | 0402 resistors, 0402/0805 MLCCs | Ceramic decoupling and dividers throughout |
 
-Ordering notes: C5 is marked 44 uF in the schematic and sits on VSYS (2S LiPo, 8.4 V max). The BOM links a 47 uF 0805 10 V X5R part because 16 V or higher is not available in an 0805 ceramic; check voltage derating before flying. R6 can be 390 R if 383 R is unavailable (the BOM links a 390 R 1% 0201). R5 is 5.23 k 1% 0201; the LCSC part was out of stock when checked, so the BOM links the same YAGEO part at DigiKey. J2, J3 and J4 are through-hole and are hand-soldered.
+Ordering notes: The JLCPCB order is for 2 assembled boards (minimum PCBA quantity). C5 is marked 44 uF in the schematic and sits on VSYS (2S LiPo, 8.4 V max); the BOM links a 47 uF 0805 10 V X5R part because 16 V or higher is not available in an 0805 ceramic; check voltage derating before flying. C19 is the STM32F722 VCAP_1 decoupling capacitor: the LQFP-64 package exposes a single VCAP_1 pin (pin 30, not pin 47), and the BOM's 4.7 uF 0402 X5R capacitor decouples it to GND. C36 is a separate 2.2 uF capacitor on the VSYS input. All resistors are 0402 1% parts with LCSC numbers (R5 is LCSC C25907 and R6 is the 383 R LCSC C276269). J2, J3 and J4 are through-hole and are hand-soldered.
 
 ## AI Disclosure
 
-AI tools were used during this project to help review the schematic and datasheet values, debug KiCad DRC issues, fix the 3D model/STEP export. I also used AI for the below repo index.
+AI tools were used during this project to help review the schematic and datasheet values, check KiCad DRC and footprint/courtyard libraries, fix footprint overlaps, pad geometry and silkscreen placement (including small local trace reroutes for moved parts), look up replacement LCSC part numbers, regenerate production/CAD files, and draft repository documentation. The rest of the board was laid out and routed by hand.
 
 ## Repo Index
 
