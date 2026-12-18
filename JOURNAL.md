@@ -3,7 +3,7 @@ title: "Simple Flight Controller"
 github: "https://github.com/YakshithK/SimpleFlightController"
 description: "A simple flight controller based off of NotARoomba's guide."
 created_at: "2026-10-09"
-total_time: "12h 24m"
+total_time: "13h 24m"
 ---
 
 # October 9, 2026
@@ -29,3 +29,12 @@ Worked on finalizing PCB routing, sourcing parts on LCSC and some silkscreen wor
 ![](https://fabricate.hackclub-assets.com/350687c6092a5e843db0b2617f8cc43e430b3517695b40b2a3957479d948f181/image-png/Screenshot%202026-10-21%20202341.png)
 
 **Total time spent: 4h 7m**
+
+# December 18, 2026: addressed reviewer feedback such as DRC + price optimization
+<!-- fabricate:entry 6856 -->
+
+Fixed the U4 microSD courtyard, moved C32 and R15 clear of U4, rerouted LSE_OUT, SD_DAT0, and +3V3, fixed USB-C pad and NPTH DRC errors, cleaned silkscreen, moved all resistors to 0402 LCSC parts, corrected C19 VCAP, regenerated gerbers, BOM, CPL, and STEP, updated README.
+
+![](https://fabricate.hackclub-assets.com/429cac2966af9276b8329c70f6fb086b7772676f45933c10f03c180b1f93a02c/image-png/image.png)
+
+**Total time spent: 1h**
