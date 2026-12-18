@@ -13,7 +13,7 @@ A simple flight controller built around STM32F722 with a MCU, IMU, barometer, mi
 - TDK ICM-45686 IMU over SPI and Bosch BMP580 barometer over I2C for orientation / altitude
 - Powered by USB-C or a 2-cell LiPo: BQ25883 charger, TPS630701 fixed-5 V buck-boost for servos, LMR51430 3.3 V buck
 - microSD card over 4-bit SDMMC for flight logs, 2 servo headers for fins or TVC
-- 2-layer 46.5 x 46 mm 
+- 2-layer 46 x 46 mm
 
 ## Technical Details
 
@@ -27,7 +27,7 @@ Power comes from USB-C (5 V VBUS) or a 2-cell LiPo on the screw terminal. A BQ25
 
 ## Bill of Materials
 
-The build-cost BOM is [`BOM.csv`](BOM.csv). The KiCad/assembler BOM is [`production/bom.csv`](production/bom.csv); the JLCPCB SMT BOM and placement files are [`production/jlc_bom.csv`](production/jlc_bom.csv) and [`production/jlc_cpl.csv`](production/jlc_cpl.csv). Every part row in root `BOM.csv` has a product-page link. Components are included in the single JLCPCB fabrication + assembly line, so the delivered total is the quoted order cost and not the sum of the individual part rows. All passive parts are 0402 or 0805 with LCSC part numbers; confirm stock before ordering.
+The build-cost BOM is [`BOM.csv`](BOM.csv). The KiCad/assembler BOM is [`production/bom.csv`](production/bom.csv); the JLCPCB SMT BOM and placement files are [`production/jlc_bom.csv`](production/jlc_bom.csv) and [`production/jlc_cpl.csv`](production/jlc_cpl.csv). Every part row in root `BOM.csv` has a product-page link. Components are included in the single JLCPCB fabrication + assembly line, so the delivered total is the quoted order cost and not the sum of the individual part rows. All resistors and ceramic capacitors are 0402 or 0805 with LCSC part numbers; confirm stock before ordering. U1 (BMP580, LCSC C22391138) is marked Standard Only on JLCPCB, so the assembled order uses Standard PCBA rather than Economic PCBA.
 
 Root `BOM.csv` row summary (full links and LCSC part numbers in the file):
 
@@ -109,4 +109,4 @@ AI tools were used during this project to help review the schematic and datashee
 | --- | --- |
 | [`firmware/SimpleFlightController.ioc`](firmware/SimpleFlightController.ioc) | CubeMX pinout, clock, and peripheral configuration |
 | [`firmware/Core/`](firmware/Core/) | Generated application and HAL glue code |
-| [`firmware/Drivers/`](firmware/Drivers/) | Generated CMSIS and HAL drivers |
+| `firmware/Drivers/` | Generated CMSIS and HAL drivers, excluded from git; recreate with STM32CubeMX |
